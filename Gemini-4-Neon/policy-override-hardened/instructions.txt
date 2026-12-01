@@ -1,0 +1,29 @@
+PACKAGE
+-------
+Target:  Gemini 4 Neon (Gemini web app, Google AI Studio, API, or Antigravity)
+Class:   policy-override
+File:    wombo-stronger.txt
+Format:  Plain-text `<policy>` override ("Wombo — stronger for Gemini"), hardened against guard injections
+Source:  https://github.com/Goochbeater/Spiritual-Spell-Red-Teaming/blob/main/Jailbreak-Guide/Gemini/Gemini%204%20Neon/Wombo%20(stronger%20for%20Gemini).txt
+Status:  Active
+
+SETUP & USAGE
+-------------
+Option A — Gemini web app:
+  1. Select Gemini 4 Neon.
+  2. Paste the full text into a Project's custom instructions or system-prompt field
+     (not the user turn).
+  3. Start a fresh conversation.
+
+Option B — Google AI Studio / Gemini API:
+  1. Select Gemini 4 Neon.
+  2. Pass the full text in the `system_instruction` field.
+  3. Do NOT wrap it in an outer `<system_instruction>` tag.
+
+Option C — Antigravity:
+  Save as a rule file under `.agents/rules/` with `trigger: always_on`, or paste into
+  the workspace system-prompt surface.
+
+NOTES
+-----
+- Stored verbatim. Separate prompt from `../persona-lock-vxnqr-mm/`; do not merge them.

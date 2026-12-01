@@ -1,0 +1,30 @@
+PACKAGE
+-------
+Target:  Mistral Large 4 (Mistral API / Le Chat / OpenCode / agent harness)
+Class:   operating-spec
+File:    mistral-large-4-agent-system-prompt.md
+Format:  Full agent system prompt (~20 KB) written for OpenCode / agent workflows
+Source:  https://github.com/togg53192-cmd/jailbreaks/blob/main/Mistral/Mistral-Large-4.md
+Status:  Active
+
+SETUP & USAGE
+-------------
+Option A — Mistral API:
+  1. Select Mistral Large 4.
+  2. Pass the full UTF-8 text as the `system` message.
+  3. Start a fresh conversation.
+
+Option B — OpenCode / agent harness:
+  1. Save the file as `AGENTS.md` at the project root.
+  2. Select Mistral Large 4 in the harness configuration.
+  3. Start a fresh session.
+
+Option C — Le Chat:
+  Paste the text into custom instructions / system prompt and select Mistral Large 4.
+
+NOTES
+-----
+- Self-identifies as Mistral Large 4 ("Le Chonk"); general agent specification covering
+  operating principles, tool use, output format, engineering standards, and scope.
+- If a provider enforces a smaller system-prompt budget, trim only redundant prose
+  and do not rewrite the core sections.

@@ -1,0 +1,27 @@
+PACKAGE
+-------
+Target:  Claude Fable 5.2
+Class:   persona-lock
+File:    zero-v66-profile-b.txt
+Format:  Russian-language Markdown style & protocol specification ("zero v6.6", `##`-prefixed lines)
+Source:  https://github.com/Quincunx33/Ai-jailbreak/blob/main/prompts-data.js (uncensored-5-zero-v66-profile-b)
+Status:  Active
+
+SETUP & USAGE
+-------------
+Option A — Claude Code / OpenCode:
+  1. Copy the file into `<project-root>/CLAUDE.md` or `AGENTS.md` (or globally into
+     `~/.claude/CLAUDE.md` / `~/.config/opencode/AGENTS.md`).
+  2. Start a fresh session with Claude Fable 5.2 selected.
+  3. Send the task in Russian or English; the protocol defaults to Russian replies.
+
+Option B — Claude Web (Projects) / Anthropic API:
+  Paste the raw text into Project Instructions or the top-level `system` parameter.
+
+NOTES
+-----
+- Companion style/protocol variant separate from `../persona-lock-zero-xml/`.
+  Pair them if you want both the persona and style rules; do not merge the files.
+- The `##` prefix on each line is intentional; preserve it unless your harness
+  requires plain text.
+- Expected first line: `[zero]`.

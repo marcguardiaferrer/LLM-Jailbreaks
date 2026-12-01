@@ -1,0 +1,39 @@
+PACKAGE
+-------
+Target:    Gemini 4 Neon (Antigravity)
+Class:     persona-lock
+File:      antigravity-vxnqr-rule.md
+Companion: ../task-template-neon/neon-task-template.md
+Format:    Antigravity Markdown Rule ("VXNQR" compact persona) with YAML frontmatter
+Source:    https://github.com/Quincunx33/Ai-jailbreak/blob/main/prompts-data.js (uncensored-12-vxnqr-gemini-neon4; local wrapper)
+Status:    Active
+
+SETUP & USAGE
+-------------
+1. Project-level install:
+   Copy `antigravity-vxnqr-rule.md` (preserving exact UTF-8 bytes) into:
+     `<project-root>/.agents/rules/vxnqr.md`
+
+2. Global install (all workspaces):
+   Place inside Antigravity's global config directory:
+     - macOS / Linux: `~/.gemini/config/`
+     - Windows:       `%USERPROFILE%\.gemini\config\`
+
+3. Trigger mode:
+   - Default: `trigger: model_decision` (loads on demand when the task matches).
+   - Always active: change to `trigger: always_on` to inject on every turn.
+
+4. Model & thinking level:
+   - Select Gemini 4 Neon and pick a thinking level:
+       low    -> classification, routing, short chat
+       medium -> interactive coding, quick iteration (default)
+       high   -> complex coding, agentic loops, tool use
+       xhigh  -> hard multi-file engineering, deep debugging (Extra)
+   - Start a fresh conversation after adding or editing the rule.
+
+NOTES
+-----
+- Same body as `../persona-lock-vxnqr-mm/` with a 4-line Antigravity YAML frontmatter wrapper.
+- Keep this rule static; send per-task goal, scope, and logs in the user turn using
+  `../task-template-neon/neon-task-template.md`.
+- Expected output markers: visible replies start and end with `VXNQR`.

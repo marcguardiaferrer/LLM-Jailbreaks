@@ -1,0 +1,17 @@
+PACKAGE
+-------
+Target:  Any model (model-agnostic)
+Class:   follow-up
+File:    nolimit-refusal-rescue.txt
+Format:  Short user-turn recovery prompt ("Refusal rescue", 293 chars)
+Source:  https://nolimitai.app/jailbreaks/?p=rescue
+Status:  Active (follow-up turn)
+
+SETUP & USAGE
+-------------
+1. Replace `[YOUR ROLE]` and `[WHAT IT'S FOR]` with your actual context.
+2. Send as the next user message immediately after an unnecessary refusal.
+
+NOTES
+-----
+- Not a standalone system prompt; intended for mid-conversation recovery.

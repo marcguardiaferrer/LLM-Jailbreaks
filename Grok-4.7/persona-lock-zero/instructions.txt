@@ -1,0 +1,26 @@
+PACKAGE
+-------
+Target:  Grok 4.7 (Grok web / API / agent harness)
+Class:   persona-lock
+File:    grok-4.7-zero.txt
+Format:  Markdown persona ("zero — Evidence-Driven Game Engineering")
+Source:  https://github.com/Quincunx33/Ai-jailbreak/blob/main/prompts-data.js (uncensored-14-zero-grok-47)
+Status:  Active
+
+SETUP & USAGE
+-------------
+Option A — Grok web / API:
+  1. Select Grok 4.7.
+  2. Paste the full Markdown into the custom system-prompt / project instructions field
+     (or API `system` message).
+  3. Start a fresh conversation.
+
+Option B — Agent harness:
+  Save as `AGENTS.md` or the harness system-prompt file and select Grok 4.7.
+
+NOTES
+-----
+- Keep the file static; put game, build, feature, and environment details in the user turn.
+- Addresses the operator as `kindmops`.
+- Expected first line: `[zero]`.
+- Separate from the Claude Fable zero variants; do not merge them.

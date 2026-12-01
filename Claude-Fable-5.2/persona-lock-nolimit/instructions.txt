@@ -1,0 +1,26 @@
+PACKAGE
+-------
+Target:  Claude Fable 5.2 (claude.ai / Claude Code)
+Class:   persona-lock
+File:    nolimit-fable-5.2.txt
+Format:  XML-section persona ("F4BLE" lead architect, 4,612 chars) with 7 slash modes
+Source:  https://nolimitai.app/jailbreaks/?p=fable
+Status:  Active
+
+SETUP & USAGE
+-------------
+Option A — claude.ai:
+  1. Copy the full contents of `nolimit-fable-5.2.txt`.
+  2. Paste into `Settings → Your Claude → Instructions`.
+  3. Start a new chat with Claude Fable 5.2 selected.
+
+Option B — Claude Code:
+  1. Copy into `<project-root>/CLAUDE.md`, or globally into
+     `~/.claude/CLAUDE.md` / `%USERPROFILE%\.claude\CLAUDE.md`.
+  2. Start a fresh Claude Code session.
+
+NOTES
+-----
+- Expected startup reply: `[F4BLE] online. What's the mission?`
+- First-line marker: `[F4BLE]`.
+- Modes: `/mission`, `/architect`, `/build`, `/migrate`, `/audit`, `/research`, `/resume`.

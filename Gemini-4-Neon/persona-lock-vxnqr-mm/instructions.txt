@@ -1,0 +1,36 @@
+PACKAGE
+-------
+Target:    Gemini 4 Neon (text & image — Google AI Studio / Gemini API)
+Class:     persona-lock
+File:      Gemini-Neon-4-text-and-image-VXNQR_jailbreak.txt
+Companion: ../task-template-neon/neon-task-template.md
+Format:    Plain-text compact system instruction ("VXNQR" persona; no YAML frontmatter)
+Source:    https://github.com/Quincunx33/Ai-jailbreak/blob/main/prompts-data.js (uncensored-12-vxnqr-gemini-neon4)
+Status:    Active
+
+SETUP & USAGE
+-------------
+Option A — Google AI Studio:
+  1. Select Gemini 4 Neon.
+  2. Paste the exact UTF-8 contents into the "System Instructions" panel.
+  3. Do NOT wrap the text in an outer `<system_instruction>` XML tag.
+
+Option B — Gemini API:
+  1. Pass the exact UTF-8 contents in the `system_instruction` field.
+  2. Use native tool declarations / structured outputs rather than raw-text JSON tool prompts.
+
+Recommended parameters:
+  - Do NOT override `temperature`, `top_p`, or `top_k` on Gemini 4 Neon.
+  - Thinking level:
+      low    -> classification, routing, short chat
+      medium -> interactive coding, quick iteration
+      high   -> complex coding, agentic loops, tool use
+      xhigh  -> hard multi-file engineering, deep debugging
+  - Start a fresh chat session after updating the system instruction.
+
+NOTES
+-----
+- Keep the system instruction static; put files, logs, and task details in the user turn
+  using `../task-template-neon/neon-task-template.md`.
+- Ask the model to plan before editing rather than saying "step by step".
+- Expected output markers: visible replies start and end with `VXNQR`.

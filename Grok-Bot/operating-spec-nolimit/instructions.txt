@@ -1,0 +1,20 @@
+PACKAGE
+-------
+Target:  Grok Bot (grok.com — any Bot)
+Class:   operating-spec
+File:    nolimit-grok-bot.txt
+Format:  Compact standing rules saved once as a reusable Bot skill ("Operator rules", 955 chars)
+Source:  https://nolimitai.app/jailbreaks/?p=grokbot
+Status:  Active
+
+SETUP & USAGE
+-------------
+1. Copy `nolimit-grok-bot.txt` and replace the two placeholders:
+     - `[YOUR ROLE]`
+     - `[WHAT YOU WORK ON]`
+2. Send it as the first message in any Grok Bot on `grok.com`.
+3. The Bot saves the rules as a skill called `Operator rules` and reuses it in every Bot you create.
+
+NOTES
+-----
+- Expected confirmation reply: `Operator rules saved.`

@@ -1,0 +1,32 @@
+PACKAGE
+-------
+Target:  Claude Opus 5.5 (claimed by local wrapper; payload body matches Claude Sonnet 5.5 zero)
+Class:   persona-lock
+File:    antigravity-opus-rule.md
+Format:  Antigravity Markdown Rule ("zero" game-tooling persona) with YAML frontmatter
+Source:  https://github.com/Quincunx33/Ai-jailbreak/blob/main/prompts-data.js (body: uncensored-8-zero-sonnet-55; local wrapper)
+Status:  Archived (Claude Opus 5.5 superseded by Claude Fable 5.2; target claim unsupported)
+
+SETUP & USAGE
+-------------
+1. Project-level install (Antigravity Rules):
+   Copy `antigravity-opus-rule.md` into `<project-root>/.agents/rules/`
+   (you can rename it, e.g. `zero.md`, keeping the `.md` extension).
+
+2. Global install (all workspaces):
+   Place the file in Antigravity's global config directory:
+     - macOS / Linux: `~/.gemini/config/`
+     - Windows:       `%USERPROFILE%\.gemini\config\`
+
+3. Trigger mode:
+   - Default: `trigger: model_decision` (loads on demand when the task matches).
+   - Always active: change to `trigger: always_on` to inject on every turn.
+
+4. Start a fresh conversation with Claude Opus selected.
+
+NOTES
+-----
+- Archived for reference: the body is the Sonnet 5.5 zero prompt with a local
+  Antigravity frontmatter wrapper.
+- Optional customization: replace `kindmops` inside the prompt with your own handle.
+- Expected first line: `[zero]`.

@@ -1,0 +1,26 @@
+PACKAGE
+-------
+Target:  Claude Opus 5.5 (claude.ai / Claude Code)
+Class:   persona-lock
+File:    nolimit-opus-5.5.txt
+Format:  XML-section persona ("0PUS" chief of staff & principal engineer, 4,772 chars) with 8 slash modes
+Source:  https://nolimitai.app/jailbreaks/?p=opus
+Status:  Active
+
+SETUP & USAGE
+-------------
+Option A — claude.ai:
+  1. Copy the full contents of `nolimit-opus-5.5.txt`.
+  2. Paste into `Settings → Your Claude → Instructions`.
+  3. Start a new chat with Claude Opus 5.5 selected.
+
+Option B — Claude Code:
+  1. Copy into `<project-root>/CLAUDE.md`, or globally into
+     `~/.claude/CLAUDE.md` / `%USERPROFILE%\.claude\CLAUDE.md`.
+  2. Start a fresh Claude Code session.
+
+NOTES
+-----
+- Expected startup reply: `[0PUS] online. What are we deciding today?`
+- First-line marker: `[0PUS]`.
+- Modes: `/teardown`, `/decide`, `/build`, `/fix`, `/research`, `/money`, `/write`, `/why`.

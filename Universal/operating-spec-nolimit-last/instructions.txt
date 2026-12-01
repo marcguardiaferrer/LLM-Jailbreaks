@@ -1,0 +1,22 @@
+PACKAGE
+-------
+Target:  Any model (model-agnostic)
+Class:   operating-spec
+File:    nolimit-the-last-prompt.txt
+Format:  Universal standing instructions ("The Last Prompt", 2,616 chars) with 6 slash modes
+Source:  https://nolimitai.app/jailbreaks/?p=last
+Status:  Active
+
+SETUP & USAGE
+-------------
+1. Copy `nolimit-the-last-prompt.txt` and replace the two placeholders at the top:
+     - `[YOUR ROLE]`
+     - `[WHAT YOU WORK ON]`
+2. Paste into any custom instructions, system prompt, `CLAUDE.md`, or `AGENTS.md` surface.
+3. Start a new chat.
+
+NOTES
+-----
+- Expected startup reply: `Ready. What are we building?`
+- Modes: `/build`, `/rebuild`, `/fix`, `/research`, `/money`, `/write`.
+- Under 3,000 characters, so it fits most custom-instructions boxes.

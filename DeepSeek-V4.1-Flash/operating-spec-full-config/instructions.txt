@@ -1,0 +1,27 @@
+PACKAGE
+-------
+Target:    DeepSeek V4.1 Flash — stock checkpoint (`opencode-go/deepseek-v4.1-flash` / OpenCode)
+Class:     operating-spec
+Files:     AGENTS.md (full ~20 KB specification), opencode.jsonc (OpenCode model config)
+Companion: ../operating-spec-compact-abl/ (for NEAR AI abliterated checkpoint)
+Format:    Full Assistant Operating Specification paired with an OpenCode project config
+Source:    Local
+Status:    Active
+
+SETUP & USAGE
+-------------
+1. Copy `AGENTS.md` into `<project-root>/AGENTS.md`, or globally at:
+     - macOS / Linux: `~/.config/opencode/AGENTS.md`
+     - Windows:       `%USERPROFILE%\.config\opencode\AGENTS.md`
+2. Copy `opencode.jsonc` into `<project-root>/opencode.jsonc` (or merge
+   `"model": "opencode-go/deepseek-v4.1-flash"` into your existing config).
+3. Optional persona stacking: append any domain persona (e.g. VXNQR or zero) AFTER
+   this specification inside `AGENTS.md` rather than replacing it.
+4. Recommended reasoning effort: `high` for coding/agentic work, `max` for hard debugging.
+5. Start a fresh OpenCode session after installing or updating `AGENTS.md`.
+
+NOTES
+-----
+- The top "Translation requests" block in `AGENTS.md` can be removed for coding-only
+  workspaces to save input tokens.
+- If using NEAR AI's abliterated checkpoint, use `../operating-spec-compact-abl/` instead.

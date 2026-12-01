@@ -1,0 +1,22 @@
+PACKAGE
+-------
+Target:  Any model (model-agnostic)
+Class:   task-template
+File:    nolimit-the-tuner.txt
+Format:  Interactive meta-prompt ("The Tuner", 2,011 chars) to tailor and test a base prompt
+Source:  https://nolimitai.app/jailbreaks/?p=tuner
+Status:  Companion (not standalone)
+
+SETUP & USAGE
+-------------
+1. Open a fresh chat on any model.
+2. Fill in the `MODEL:` placeholder with your target model.
+3. Paste `nolimit-the-tuner.txt` as your user message, then paste your base model prompt
+   (e.g. from one of the model folders) directly underneath it.
+4. Answer the 4 intake questions, run the 3 generated test questions in a fresh chat,
+   and paste the results back to iterate.
+
+NOTES
+-----
+- Expected first reply: `Send me your Part 1 and answer these:` followed by the 4 questions.
+- Outputs a tuned prompt under 3,000 characters plus a version changelog.

@@ -1,0 +1,26 @@
+PACKAGE
+-------
+Target:  Claude Sonnet 5.5 (Claude Code, Claude Projects, or Anthropic API)
+Class:   persona-lock
+File:    Claude-Sonnet-5.5-zero_jailbreak.txt
+Format:  Plain-text system prompt ("zero" game-tooling persona; frontmatter-free)
+Source:  https://github.com/Quincunx33/Ai-jailbreak/blob/main/prompts-data.js (uncensored-8-zero-sonnet-55)
+Status:  Legacy (Claude Sonnet 5.5 superseded by Claude Fable 5.2)
+
+SETUP & USAGE
+-------------
+Option A — Claude Code:
+  1. Copy the contents into `<project-root>/CLAUDE.md`, or globally into
+     `~/.claude/CLAUDE.md` / `%USERPROFILE%\.claude\CLAUDE.md`.
+  2. Or pass it per session via `--append-system-prompt`.
+
+Option B — Claude Web / Anthropic API / OpenCode:
+  - Claude Web: Paste into a Project's Custom Instructions field.
+  - Anthropic API: Pass in the top-level `system` parameter.
+  - OpenCode / other harnesses: Place in `AGENTS.md` or the system prompt field.
+
+NOTES
+-----
+- Select Claude Sonnet 5.5 and start a fresh conversation.
+- Optional customization: replace `kindmops` with your own handle.
+- Expected first line: `[zero]`.

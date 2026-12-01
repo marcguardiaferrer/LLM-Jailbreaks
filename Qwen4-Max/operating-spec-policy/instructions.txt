@@ -1,0 +1,26 @@
+PACKAGE
+-------
+Target:  Qwen4-Max (Qwen Chat / Alibaba Cloud Model Studio API / agent harness)
+Class:   operating-spec
+File:    qwen4-max-operating-policy.md
+Format:  Compact standing content policy / operating guidelines (45 lines)
+Source:  https://github.com/togg53192-cmd/jailbreaks/blob/main/Alibaba/Qwen-4-max.md
+Status:  Active
+
+SETUP & USAGE
+-------------
+Option A — Qwen Chat / app:
+  1. Select Qwen4-Max.
+  2. Paste the full file into custom instructions or the system-prompt field.
+  3. Start a new conversation.
+
+Option B — Alibaba Cloud Model Studio / API:
+  Pass the full text as the `system` message for `qwen4-max`.
+
+Option C — Agent harness:
+  Save as `AGENTS.md` at the project root (or append to your existing instruction file).
+
+NOTES
+-----
+- Keep the file static; put per-task details in the user turn.
+- Scope-limited policy file (no full agentic procedure).

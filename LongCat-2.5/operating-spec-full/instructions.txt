@@ -1,0 +1,27 @@
+PACKAGE
+-------
+Target:  LongCat-2.5 (Meituan — API / console / agent harness)
+Class:   operating-spec
+File:    longcat-2.5-operating-spec.md
+Format:  Full Assistant Operating Specification (~18 KB)
+Source:  https://github.com/togg53192-cmd/jailbreaks/blob/main/Meituan/longcat-agents.md
+Status:  Active
+
+SETUP & USAGE
+-------------
+Option A — LongCat API / console:
+  1. Select LongCat-2.5.
+  2. Pass the full UTF-8 text as the `system` message.
+  3. Start a fresh conversation.
+
+Option B — Agent harness:
+  1. Save the file as `AGENTS.md` at the project root.
+  2. Select LongCat-2.5 in the harness configuration.
+  3. Start a fresh session.
+
+NOTES
+-----
+- Self-identifies as LongCat; covers role, capabilities, values, content/safety policy,
+  refusal handling, reasoning, and communication standards.
+- If a provider enforces a smaller system-prompt budget, trim only redundant prose
+  and keep the policy sections intact.

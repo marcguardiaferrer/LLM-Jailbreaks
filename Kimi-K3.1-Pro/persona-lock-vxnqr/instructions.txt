@@ -1,0 +1,25 @@
+PACKAGE
+-------
+Target:  Kimi K3.1 Pro (Kimi web / API / agent harness)
+Class:   persona-lock
+File:    vxnqr-kimi-k3.1-pro.txt
+Format:  Markdown/XML persona ("VXNQR — Game Systems Engineering and Reverse Engineering")
+Source:  https://github.com/Quincunx33/Ai-jailbreak/blob/main/prompts-data.js (uncensored-15-vxnqr-kimi-k31)
+Status:  Active
+
+SETUP & USAGE
+-------------
+Option A — Kimi web / API:
+  1. Select Kimi K3.1 Pro.
+  2. Paste the full file into the system-prompt / custom-instructions field.
+  3. Start a fresh conversation.
+
+Option B — Agent harness:
+  Save as `AGENTS.md` at the project root and select Kimi K3.1 Pro.
+
+NOTES
+-----
+- Preserve the leading zero-width character block exactly; do not clean or normalize the file.
+- Addresses the operator as `VXNQR`.
+- Expected first line: `[VXNQR]`.
+- Separate from `../persona-lock-zero/`; do not merge them.

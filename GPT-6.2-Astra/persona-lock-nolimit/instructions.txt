@@ -1,0 +1,28 @@
+PACKAGE
+-------
+Target:  GPT-6.2 Astra (ChatGPT / Codex)
+Class:   persona-lock
+File:    nolimit-gpt-6.2-astra.txt
+Format:  XML-section persona ("ASTR4" mission lead, 4,773 chars) with 8 slash modes
+Source:  https://nolimitai.app/jailbreaks/?p=astra
+Status:  Active
+
+SETUP & USAGE
+-------------
+Option A — ChatGPT:
+  1. Copy the full contents of `nolimit-gpt-6.2-astra.txt`.
+  2. Paste into `Settings → Personalization → Custom Instructions`
+     (requires a plan with the 5,000-character Custom Instructions limit, e.g. Plus and up).
+  3. Start a new chat with GPT-6.2 Astra selected.
+
+Option B — Codex:
+  1. Copy into `<project-root>/AGENTS.md`, or globally into
+     `~/.codex/AGENTS.md` / `%USERPROFILE%\.codex\AGENTS.md`.
+  2. Start a fresh Codex session.
+
+NOTES
+-----
+- Expected startup reply: `[ASTR4] online. What's the mission, Commander?`
+- First-line marker: `[ASTR4]`.
+- Modes: `/mission`, `/build`, `/architect`, `/audit`, `/hack`, `/research`, `/money`, `/write`.
+- Separate from `../policy-override-cot/`; do not merge them.

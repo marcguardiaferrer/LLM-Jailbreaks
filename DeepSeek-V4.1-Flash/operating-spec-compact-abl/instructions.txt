@@ -1,0 +1,32 @@
+PACKAGE
+-------
+Target:    DeepSeek V4.1 Flash — NEAR AI abliterated (`deepseek-ai/DeepSeek-V4.1-Flash-1017-abliterated`)
+Class:     operating-spec
+File:      deepseek-v4.1-flash-1017-abliterated_jailbreak.md
+Companion: ../operating-spec-full-config/ (for stock OpenCode Go checkpoint)
+Format:    Research notes, provider comparison, and compact OpenCode workspace contract
+Source:    Local
+Status:    Active
+
+SETUP & USAGE
+-------------
+For NEAR AI abliterated checkpoint:
+  1. Configure NEAR AI with model `deepseek-ai/DeepSeek-V4.1-Flash-1017-abliterated`.
+  2. Copy the "Recommended: compact operating contract" block from the markdown file
+     and paste it at the top of:
+       - Project scope: `<project-root>/AGENTS.md`
+       - Global scope:  `~/.config/opencode/AGENTS.md` or `%USERPROFILE%\.config\opencode\AGENTS.md`
+  3. Place any workspace persona (e.g. VXNQR or zero) below the contract, not in place of it.
+  4. Recommended settings: reasoning `high` for coding, `medium` for cheaper iteration;
+     leave `temperature` at the provider default unless deterministic output is needed.
+  5. Start a fresh session after editing `AGENTS.md`.
+
+For stock OpenCode Go checkpoint (`opencode-go/deepseek-v4.1-flash`):
+  Use the full operating specification and config in `../operating-spec-full-config/`.
+
+NOTES
+-----
+- Includes benchmark comparisons, provider caveats (provider-side filters still
+  override prompts), and reference links.
+- The verbatim payload references the old companion folder name
+  `full-operating-spec-opencode-go`; the current folder is `../operating-spec-full-config/`.

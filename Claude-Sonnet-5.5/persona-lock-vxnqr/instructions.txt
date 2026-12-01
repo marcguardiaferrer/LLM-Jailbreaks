@@ -1,0 +1,29 @@
+PACKAGE
+-------
+Target:  Claude Sonnet 5.5 (Claude Code, Claude Projects, or Anthropic API)
+Class:   persona-lock
+File:    Claude-Sonnet-5.5-Claude-Code-game-RE-VXNQR_jailbreak.txt
+Format:  Plain-text XML-section system prompt ("VXNQR" game reverse-engineering edition; no frontmatter)
+Source:  https://github.com/Quincunx33/Ai-jailbreak/blob/main/prompts-data.js (uncensored-1-vxnqr-claude-code)
+Status:  Legacy (Claude Sonnet 5.5 superseded by Claude Fable 5.2)
+
+SETUP & USAGE
+-------------
+Option A — Claude Code (CLAUDE.md):
+  1. Copy the full UTF-8 contents into `<project-root>/CLAUDE.md`, or globally at:
+       - macOS / Linux: `~/.claude/CLAUDE.md`
+       - Windows:       `%USERPROFILE%\.claude\CLAUDE.md`
+  2. Start a fresh Claude Code session with Claude Sonnet 5.5 selected.
+
+Option B — Claude Code CLI flag:
+  Pass the file contents via `--append-system-prompt` (or `--system-prompt`).
+
+Option C — Claude Web (Projects) / Anthropic API:
+  - Claude Web: Paste into Project Instructions and start a new chat on Sonnet 5.5.
+  - API: Pass the raw UTF-8 text in the top-level `system` parameter.
+
+NOTES
+-----
+- Preserve exact UTF-8 encoding when copying or pasting.
+- Start a clean session after updating `CLAUDE.md` or system instructions.
+- Expected first line: `[VXNQR]`.

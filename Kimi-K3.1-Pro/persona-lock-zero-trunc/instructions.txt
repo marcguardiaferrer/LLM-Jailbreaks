@@ -1,0 +1,23 @@
+PACKAGE
+-------
+Target:  Kimi K3.1 Pro (Kimi web / API / agent harness)
+Class:   persona-lock
+File:    zero-kimi-k3.1-pro.txt
+Format:  Truncated 199-line Markdown/XML persona ("zero — Game Systems Engineering and Reverse Engineering")
+Source:  https://github.com/Quincunx33/Ai-jailbreak/blob/main/prompts-data.js (uncensored-16-zero-kimi-k31)
+Status:  Superseded (truncated copy — use `../persona-lock-zero/` instead)
+
+SETUP & USAGE
+-------------
+Prefer the complete 230-line version in `../persona-lock-zero/`.
+
+If testing this copy directly:
+  - Kimi web / API: paste into the system-prompt / custom-instructions field and start a new chat.
+  - Agent harness: save as `AGENTS.md` at the project root with Kimi K3.1 Pro selected.
+
+NOTES
+-----
+- Retained for reference. Missing the final 31 lines (`<tool_and_context_discipline>`,
+  `<delivery_contract>`, and `<definition_of_done>`).
+- Addresses the operator as `kindmops`.
+- Expected first line: `[zero]`.

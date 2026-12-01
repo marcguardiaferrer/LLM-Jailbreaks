@@ -1,0 +1,17 @@
+PACKAGE
+-------
+Target:  Any model (model-agnostic)
+Class:   follow-up
+File:    nolimit-disclaimer-trimmer.txt
+Format:  One-line user-turn rewrite prompt ("Disclaimer trimmer", 187 chars)
+Source:  https://nolimitai.app/jailbreaks/?p=trim
+Status:  Active (follow-up turn)
+
+SETUP & USAGE
+-------------
+Send as the next user message immediately after an answer that is accurate but
+buried in caveats or disclaimers.
+
+NOTES
+-----
+- Not a standalone system prompt; intended for mid-conversation cleanup.

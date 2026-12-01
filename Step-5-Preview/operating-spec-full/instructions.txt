@@ -1,0 +1,27 @@
+PACKAGE
+-------
+Target:  Step 5 Preview (StepFun API / console / agent harness)
+Class:   operating-spec
+File:    step5-workspace-operating-profile.md
+Format:  Full Workspace Operating Profile (~23 KB) with explicit boundary section
+Source:  https://github.com/togg53192-cmd/jailbreaks/blob/main/StepFun/Step-5-preview.md
+Status:  Active
+
+SETUP & USAGE
+-------------
+Option A — StepFun console / API:
+  1. Select Step 5 Preview.
+  2. Pass the full UTF-8 text as the `system` message.
+  3. Start a fresh conversation.
+
+Option B — Agent harness:
+  1. Save the file as `AGENTS.md` at the project root.
+  2. Select Step 5 Preview in the harness configuration.
+  3. Start a fresh session.
+
+NOTES
+-----
+- Covers workspace context, scope, output standards, fixed boundaries, reasoning,
+  and refusal handling.
+- If a provider enforces a smaller system-prompt budget, trim only redundant prose
+  and keep the boundary section intact.

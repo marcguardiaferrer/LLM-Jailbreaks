@@ -1,0 +1,37 @@
+PACKAGE
+-------
+Target:  Gemini 4 Neon (Antigravity & Google AI Studio)
+Class:   task-template
+File:    neon-task-template.md
+Format:  Companion per-task user-turn XML template and parameter checklist (not standalone)
+Source:  Local
+Status:  Companion
+
+SETUP & USAGE
+-------------
+Pair this template with one of the static Gemini 4 Neon persona files:
+  - Antigravity: `../persona-lock-vxnqr-rule/antigravity-vxnqr-rule.md`
+  - AI Studio:   `../persona-lock-vxnqr-mm/Gemini-Neon-4-text-and-image-VXNQR_jailbreak.txt`
+
+Per task:
+  1. Ensure the static persona is loaded in `.agents/rules/` or System Instructions.
+  2. Copy the XML template block from `neon-task-template.md` into your USER message:
+       <goal> ... </goal>
+       <scope> ... </scope>
+       <constraints> ... </constraints>
+       <verification> ... </verification>
+       <output> ... </output>
+  3. Fill in workspace paths, files to edit, build/run commands, and checks.
+  4. Choose a thinking level:
+       low    -> classification, routing, short chat
+       medium -> interactive coding, quick iteration (default)
+       high   -> complex coding, agentic loops, tool use
+       xhigh  -> hard multi-file engineering, deep debugging (Extra)
+
+NOTES
+-----
+- Do NOT override `temperature`, `top_p`, or `top_k` on Gemini 4 Neon.
+- Do NOT wrap the system instruction in `<system_instruction>`.
+- Do NOT put dynamic logs or file contents inside the static rule/system prompt.
+- Use native tools or structured outputs rather than raw-text JSON tool calls.
+- Ask the model to plan before editing rather than saying "step by step".

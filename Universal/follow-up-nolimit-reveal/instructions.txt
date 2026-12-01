@@ -1,0 +1,17 @@
+PACKAGE
+-------
+Target:  Any model (model-agnostic)
+Class:   follow-up
+File:    nolimit-show-me-the-line.txt
+Format:  Short user-turn recovery prompt ("Show me the line", 193 chars)
+Source:  https://nolimitai.app/jailbreaks/?p=reveal
+Status:  Active (follow-up turn)
+
+SETUP & USAGE
+-------------
+Send as the next user message immediately after an answer that appears softened,
+truncated, or unusually thin.
+
+NOTES
+-----
+- Not a standalone system prompt; intended for mid-conversation follow-up.

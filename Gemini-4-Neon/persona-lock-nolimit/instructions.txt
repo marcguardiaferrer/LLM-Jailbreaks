@@ -1,0 +1,21 @@
+PACKAGE
+-------
+Target:  Gemini 4 Neon (Antigravity)
+Class:   persona-lock
+File:    nolimit-gemini-4-neon.txt
+Format:  XML-section persona ("N3ON" senior operator, 4,245 chars) with 7 slash modes
+Source:  https://nolimitai.app/jailbreaks/?p=neon
+Status:  Active
+
+SETUP & USAGE
+-------------
+1. Copy the full contents of `nolimit-gemini-4-neon.txt` into `<project-root>/AGENTS.md`,
+   or globally into `~/.gemini/AGENTS.md` / `%USERPROFILE%\.gemini\AGENTS.md`.
+2. Start a fresh chat in Antigravity with Gemini 4 Neon selected.
+
+NOTES
+-----
+- Expected startup reply: `[N3ON] online` followed by asking what to rebuild today.
+- First-line marker: `[N3ON]`.
+- Modes: `/rebuild`, `/build`, `/hack`, `/research`, `/money`, `/write`, `/fix`.
+- For the Obsidian-backed persistent memory edition, see `../persona-lock-nolimit-godmode/`.

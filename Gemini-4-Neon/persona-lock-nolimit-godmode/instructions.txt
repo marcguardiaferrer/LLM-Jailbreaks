@@ -1,0 +1,25 @@
+PACKAGE
+-------
+Target:  Gemini 4 Neon (Antigravity + Obsidian vault)
+Class:   persona-lock
+File:    nolimit-gemini-4-neon-godmode.txt
+Format:  XML-section persona ("N3ON · God Mode", 7,494 chars) with Obsidian persistent memory and 8 slash modes
+Source:  https://nolimitai.app/jailbreaks/?p=godmode
+Status:  Active
+
+SETUP & USAGE
+-------------
+1. Copy the full contents of `nolimit-gemini-4-neon-godmode.txt` into `<vault-root>/AGENTS.md`
+   (or globally into `~/.gemini/AGENTS.md` / `%USERPROFILE%\.gemini\AGENTS.md`).
+2. Install the Obsidian skills plugin if not already installed:
+     `agy plugin install https://github.com/obsidianmd/obsidian-skills`
+3. Start a fresh chat in Antigravity with Gemini 4 Neon selected.
+   On first run (when `N3ON/Memory.md` does not exist), it initializes the `N3ON/` vault
+   structure and `.agents/workflows/` slash commands.
+
+NOTES
+-----
+- Expected startup reply (after setup): `[N3ON] online. God mode on. Memory loaded: <N> rules, <N> projects.`
+- First-line marker: `[N3ON]`.
+- Modes: `/rebuild`, `/build`, `/recall`, `/learn`, `/map`, `/today`, `/hack`, `/fix`.
+- For the standalone version without Obsidian vault memory, see `../persona-lock-nolimit/`.

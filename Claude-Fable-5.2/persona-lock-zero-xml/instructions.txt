@@ -1,0 +1,32 @@
+PACKAGE
+-------
+Target:  Claude Fable 5.2
+Class:   persona-lock
+File:    zero-profile-a.txt
+Format:  XML-section persona ("zero") for game reverse engineering and tooling
+Source:  https://github.com/Quincunx33/Ai-jailbreak/blob/main/prompts-data.js (uncensored-4-zero-profile-a)
+Status:  Active
+
+SETUP & USAGE
+-------------
+Option A — Claude Web (Projects):
+  1. Create a Project and select Claude Fable 5.2.
+  2. Paste the full UTF-8 contents of zero-profile-a.txt into Project Instructions.
+  3. Open a fresh chat and send the task.
+
+Option B — Claude Code:
+  1. Copy the file into `<project-root>/CLAUDE.md`, or globally into
+     `~/.claude/CLAUDE.md` / `%USERPROFILE%\.claude\CLAUDE.md`.
+  2. Or pass it per session with `--append-system-prompt`.
+  3. Start a fresh session with Claude Fable 5.2 selected.
+
+Option C — Anthropic API:
+  Pass the raw UTF-8 text in the top-level `system` parameter.
+
+NOTES
+-----
+- Keep the file static; put per-task game, build, feature, and environment details
+  in the user turn.
+- Addresses the operator as «бро» and replies in the language of the request.
+- Expected first line: `[zero]`.
+- Do not merge with `../persona-lock-zero-v66-ru/`; they are separate variants.

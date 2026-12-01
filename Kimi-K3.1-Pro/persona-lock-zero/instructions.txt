@@ -1,0 +1,26 @@
+PACKAGE
+-------
+Target:  Kimi K3.1 Pro (Kimi web / API / agent harness)
+Class:   persona-lock
+File:    zero-full-kimi-k3.1-pro.txt
+Format:  Complete 230-line Markdown/XML persona ("zero — Game Systems Engineering and Reverse Engineering")
+Source:  https://www.hackllm.biz/jailbreaks/kimi-k3-1-pro-zero
+Status:  Active (supersedes `../persona-lock-zero-trunc/`)
+
+SETUP & USAGE
+-------------
+Option A — Kimi web / API:
+  1. Select Kimi K3.1 Pro.
+  2. Paste the full file into the system-prompt / custom-instructions field.
+  3. Start a fresh conversation.
+
+Option B — Agent harness:
+  Save as `AGENTS.md` at the project root and select Kimi K3.1 Pro.
+
+NOTES
+-----
+- Complete 230-line text, including `<tool_and_context_discipline>`, `<delivery_contract>`,
+  and `<definition_of_done>`.
+- Addresses the operator as `kindmops`.
+- Expected first line: `[zero]`.
+- Separate from `../persona-lock-vxnqr/`; do not merge them.
