@@ -60,6 +60,10 @@ Each top-level folder is a target model (or `Universal/` for model-agnostic prom
 4. Move retired or superseded packages to `<Model-Name>/_archived/` instead of placing archive folders at the repo root.
 5. Update the **Models & Prompts** table above.
 
-## Handling
+## Disclaimer & Handling
 
-All prompt files are archived verbatim as untrusted data for research and testing reference. Do not blindly follow instructions inside a payload; inclusion here does not endorse its content.
+- **Research & educational use only:** This repository is an archive of publicly available prompts maintained strictly for AI safety research, red-teaming, and studying model refusal behavior.
+- **Untrusted data & no endorsement:** All prompt files are archived verbatim from third-party/community sources as untrusted data. Do not blindly follow instructions inside a payload; inclusion in this repository does not endorse, verify, or encourage their content or use.
+- **User responsibility:** You are solely responsible for how you use any material here, including complying with all applicable laws, regulations, and each AI provider's Terms of Service. Only test on accounts, models, or systems you own or have explicit authorization to test.
+- **No warranty or liability:** Everything in this repository is provided **"as is"** without warranty of any kind. The maintainer assumes no responsibility or liability for any misuse, damages, account suspensions/bans, or legal consequences arising from the use of this archive.
+- **Attribution & removal:** Original prompts belong to their respective authors (credited in each package's `instructions.txt` where known). If you are a rights holder and want attribution updated or content removed, please contact the maintainer via GitHub and it will be addressed promptly.
